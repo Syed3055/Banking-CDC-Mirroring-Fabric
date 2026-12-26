@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "MirroredDatabase",
+    "displayName": "BankingDB"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "cd8c7d9d-ec9e-b0be-4f5e-910c66b44d1e"
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "name": "transactions",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/transactions",
+        "itemId": "cd8c7d9d-ec9e-b0be-4f5e-910c66b44d1e",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "customers",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/customers",
+        "itemId": "cd8c7d9d-ec9e-b0be-4f5e-910c66b44d1e",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "branches",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/branches",
+        "itemId": "cd8c7d9d-ec9e-b0be-4f5e-910c66b44d1e",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  },
+  {
+    "name": "accounts",
+    "path": "/Tables/Bronze",
+    "target": {
+      "type": "OneLake",
+      "oneLake": {
+        "path": "Tables/dbo/accounts",
+        "itemId": "cd8c7d9d-ec9e-b0be-4f5e-910c66b44d1e",
+        "workspaceId": "00000000-0000-0000-0000-000000000000",
+        "artifactType": "MountedRelationalDatabase"
+      }
+    }
+  }
+]
